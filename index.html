@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bad Boys for Life</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(to bottom, #0a0a0a, #1a1a1a);
+            color: white;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+         body {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('https://images.unsplash.com/photo-1536440136628-849c177e76a1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            line-height: 1.6;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: rgba(20, 20, 20, 0.9);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(255, 215, 0, 0.2);
+        }
+        
+        header {
+            text-align: center;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #ffd700;
+        }
+        
+        h1 {
+            color: #ffd700;
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+        
+        h2 {
+            color: #ffd700;
+            margin: 25px 0 15px;
+            padding-bottom: 5px;
+            border-bottom: 1px solid #333;
+        }
+        
+        h3 {
+            color: #ffd700;
+            margin: 20px 0 10px;
+        }
+        
+        .tagline {
+            font-style: italic;
+            color: #ccc;
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+        }
+        
+        .content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+        
+        .poster {
+            flex: 1;
+            min-width: 300px;
+            text-align: center;
+        }
+        
+        .poster img {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+        }
+        
+        .info {
+            flex: 2;
+            min-width: 300px;
+        }
+        
+        .video-container {
+            margin: 30px 0;
+            text-align: center;
+        }
+        
+        .movie-video {
+            width: 100%;
+            max-width: 800px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+        }
+        
+        .showtimes {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin: 15px 0;
+        }
+        
+        .showtime {
+            background: #222;
+            padding: 10px 20px;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+        
+        .cast-list, .details-list {
+            list-style-type: none;
+            margin-left: 20px;
+        }
+        
+        .cast-list li, .details-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid #222;
+        }
+        
+        .cast-list li:before {
+            content: "•";
+            color: #ffd700;
+            font-weight: bold;
+            display: inline-block;
+            width: 1em;
+            margin-left: -1em;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            border-top: 1px solid #333;
+            color: #777;
+        }
+        
+        @media (max-width: 768px) {
+            .content {
+                flex-direction: column;
+            }
+            
+            .poster {
+                order: -1;
+            }
+            
+            h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>BAD BOYS FOR LIFE</h1>
+            <p class="tagline">Ride together. Die together.</p>
+        </header>
+        
+        <div class="content">
+            <div class="poster">
+                <img src="image/image2.jpg" alt="Bad Boys Poster" class="poster">
+            </div>
+            
+            <div class="info">
+                <h2>SYNOPSIS</h2>
+                <p>The wife and son of a Mexican drug lord embark on a vengeful quest to kill all those involved in his trial and imprisonment – including Miami Detective Mike Lowrey. When Mike gets wounded, he teams up with partner Marcus Burnett and AMMO – a special tactical squad – to bring the culprits to justice.</p>
+                
+                <h2>RELEASE DATE</h2>
+                <p>January 17, 2020</p>
+                
+                <h2>SHOW TIMES</h2>
+                <div class="showtimes">
+                    <div class="showtime">1:30 PM</div>
+                    <div class="showtime">4:00 PM</div>
+                    <div class="showtime">7:30 PM</div>
+                    <div class="showtime">10:00 PM</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="video-container">
+            <h2>MOVIE TRAILER</h2>
+            <video class="movie-video" controls>
+                <source src="video/BadBoy.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+        
+        <div class="content">
+            <div class="info">
+                <h2>CAST</h2>
+                <ul class="cast-list">
+                    <li>Will Smith as Detective Mike Lowrey</li>
+                    <li>Martin Lawrence as Detective Marcus Burnett</li>
+                    <li>Vanessa Hudgens as Kelly</li>
+                    <li>Alexander Ludwig as Dorn</li>
+                    <li>Charles Melton as Rafe</li>
+                    <li>Paola Núñez as Rita</li>
+                </ul>
+            </div>
+            
+            <div class="info">
+                <h2>ADDITIONAL INFORMATION</h2>
+                <ul class="details-list">
+                    <li><strong>Directors:</strong> Adil El Arbi, Bilall Fallah</li>
+                    <li><strong>Runtime:</strong> 2h 4m</li>
+                    <li><strong>Rating:</strong> R</li>
+                    <li><strong>Genre:</strong> Action, Comedy, Crime</li>
+                    <li><strong>Budget:</strong> $90 million</li>
+                    <li><strong>Box Office:</strong> $426.5 million</li>
+                </ul>
+            </div>
+        </div>
+        
+        <footer>
+            <p>&copy; 2025 Bad Boys for Life | Created by Beneface Majang</p>
+        </footer>
+    </div>
+</body>
+</html>
